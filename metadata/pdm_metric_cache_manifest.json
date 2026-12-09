@@ -1,0 +1,388 @@
+{
+  "complete": true,
+  "shard_limit_bytes": 536870912,
+  "payload_format": "Original LZMA-compressed metric_cache.pkl bytes in independent tar archives",
+  "caches": [
+    {
+      "split": "navtrain",
+      "source_root": "/mnt/zhaozc_workspace/official_DrivoR_clean/data_runtime/official_metric_cache_navtrain_20261005/metric_cache",
+      "scenes": 103288,
+      "files": 103288,
+      "raw_bytes": 21964624556,
+      "metadata": [
+        {
+          "name": "metric_cache_navtrain_drivor_metadata_node_0.csv",
+          "source_sha256": "74990a747db4b4798b649e135ebe30455d49b122c29099389d3579395c69d855"
+        }
+      ],
+      "shards": [
+        {
+          "path": "data/pdm_metric_cache_navtrain-000.tar",
+          "bytes": 536852480,
+          "sha256": "040d74b8aa43da7eac3b19993ef8b7617ad5c16ba6ed7382198ed10376db7454",
+          "cache_files": 2089,
+          "cache_bytes": 526885328
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-001.tar",
+          "bytes": 536821760,
+          "sha256": "950e45491d32864c03d28a218246ce8a78c14b11567f0616c69a341d3307ea81",
+          "cache_files": 2360,
+          "cache_bytes": 535004964
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-002.tar",
+          "bytes": 536791040,
+          "sha256": "5b250049eadb3b4196e22590ff6f051d159efc2e5b45216c02eb189601429d5c",
+          "cache_files": 2323,
+          "cache_bytes": 535007288
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-003.tar",
+          "bytes": 536524800,
+          "sha256": "8bee69a69549c992f94bb36222b6bd53449b3aa5dd697bed75620caca934e522",
+          "cache_files": 2189,
+          "cache_bytes": 534856504
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-004.tar",
+          "bytes": 536524800,
+          "sha256": "d33f119252add4fe6600e8349a48acfbe442a8e27eefe0ffac0a1b2b0f823c5b",
+          "cache_files": 2709,
+          "cache_bytes": 534447376
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-005.tar",
+          "bytes": 536811520,
+          "sha256": "af997dcda3aa01e6ffc160b8274bcbf91b871a890b46596ee7384bb821dbd39a",
+          "cache_files": 2456,
+          "cache_bytes": 534910596
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-006.tar",
+          "bytes": 536852480,
+          "sha256": "90f097856af969e7ec85875846adbbc7d39ee24457a3a6c808b9027e89249ea0",
+          "cache_files": 2023,
+          "cache_bytes": 535304184
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-007.tar",
+          "bytes": 536360960,
+          "sha256": "4f1ac8c13bed1b27f3dfdcbae2444a47bd65878f48dbe3b253f4f8b37cd170d9",
+          "cache_files": 2548,
+          "cache_bytes": 534404860
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-008.tar",
+          "bytes": 536668160,
+          "sha256": "7a0125563b029911685a84d0da742e879a4f45fcaeb74097d85ee266583b4059",
+          "cache_files": 2290,
+          "cache_bytes": 534890712
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-009.tar",
+          "bytes": 536821760,
+          "sha256": "3be86f5721c45368f788e1852529fceb5989c777a43ced71d01c64ed5241a7da",
+          "cache_files": 2263,
+          "cache_bytes": 535062828
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-010.tar",
+          "bytes": 536750080,
+          "sha256": "7d25ce89467dd44f69ae30100186d472dddf36ae6e4bbe8606647a8a5aed2701",
+          "cache_files": 2888,
+          "cache_bytes": 534537164
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-011.tar",
+          "bytes": 536719360,
+          "sha256": "92159d5a97d254fdae9c90270e476cddfdf87769dc13b4b1c60ae92f45856eac",
+          "cache_files": 1834,
+          "cache_bytes": 535309668
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-012.tar",
+          "bytes": 536832000,
+          "sha256": "f8ca1787c24f75e7a36880d7a7e23c6d0412abd17b421874d5380099c814d987",
+          "cache_files": 2996,
+          "cache_bytes": 534532348
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-013.tar",
+          "bytes": 536596480,
+          "sha256": "7a1e2242da93a7d323a08cc80a7d8a1f5803b593337d72ff5c380a3c71af83b6",
+          "cache_files": 2451,
+          "cache_bytes": 534712676
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-014.tar",
+          "bytes": 536688640,
+          "sha256": "90554cbfb7351dddc89a7df88774459afc1c126c5fba429280fb7b42403f047a",
+          "cache_files": 1973,
+          "cache_bytes": 535171856
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-015.tar",
+          "bytes": 536760320,
+          "sha256": "b2130ca085d750a09821b8b848ff58799e50e4b9f22f2afa43f286d9fcd1c066",
+          "cache_files": 2567,
+          "cache_bytes": 534771456
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-016.tar",
+          "bytes": 536770560,
+          "sha256": "af89cf12f59ad924729f1a1537020c556ac34edde33d3f15e3795b299ca3fa6f",
+          "cache_files": 2075,
+          "cache_bytes": 535182944
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-017.tar",
+          "bytes": 536780800,
+          "sha256": "9fa0d418fd7a5d6868124a48e9fba99cae9334bbd13c892157e842d4dd3a89a1",
+          "cache_files": 2603,
+          "cache_bytes": 534783260
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-018.tar",
+          "bytes": 536750080,
+          "sha256": "0bad94fe5d7f403b3cc2c27c74b02384f1899207c63900a3ee7f459cc92bb6fe",
+          "cache_files": 2889,
+          "cache_bytes": 534546236
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-019.tar",
+          "bytes": 536596480,
+          "sha256": "74f3d2e5d3d205cee15c06a425ac2da94172b70793bd1d1a04b27777b9d9ee42",
+          "cache_files": 2932,
+          "cache_bytes": 534344828
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-020.tar",
+          "bytes": 536770560,
+          "sha256": "d1d009fe60a3243b5022dea8134a7222546171e1702f213f7d1b6e0500d86c08",
+          "cache_files": 2296,
+          "cache_bytes": 535007732
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-021.tar",
+          "bytes": 536616960,
+          "sha256": "b7bd18cbf41fe60d0c84314efb576b975b83009d0c7193ac4e9b41ba711ced19",
+          "cache_files": 2353,
+          "cache_bytes": 534816288
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-022.tar",
+          "bytes": 536064000,
+          "sha256": "36c09f77ed3807186ba9bd0af22562d7f0bb3e3abe2e9ae35a9155747baacdcc",
+          "cache_files": 3109,
+          "cache_bytes": 533682268
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-023.tar",
+          "bytes": 536401920,
+          "sha256": "a021dc8b39fa3b3973f226c999cb1d50bf0af22f0bc13945e4067736863e888a",
+          "cache_files": 2130,
+          "cache_bytes": 534750192
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-024.tar",
+          "bytes": 536616960,
+          "sha256": "fe07fcf99996a84155e2a815baf6a39b1f71f3bb5ba7bb8e9667af8f65ff629d",
+          "cache_files": 2228,
+          "cache_bytes": 534906252
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-025.tar",
+          "bytes": 536821760,
+          "sha256": "6eb2072cb65cca966edd1ae7c5560cfd3cf9c22b1b26766badda2daab6714203",
+          "cache_files": 2672,
+          "cache_bytes": 534754688
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-026.tar",
+          "bytes": 536729600,
+          "sha256": "a5f630e9f2817e7e3bfda06ad618eb5132d1dc83f3f91d5ddce42438e4e96a84",
+          "cache_files": 2847,
+          "cache_bytes": 534548964
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-027.tar",
+          "bytes": 536770560,
+          "sha256": "cb2bf8be71a93e510e42a3b04cc4a3f1004e5a58f6b49dd28a409e117bd63db8",
+          "cache_files": 2566,
+          "cache_bytes": 534817960
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-028.tar",
+          "bytes": 536801280,
+          "sha256": "070c9e9e4130e09ffa923d1d93788fc489a8a57d93925335eb1d2f04bcfb7806",
+          "cache_files": 2829,
+          "cache_bytes": 534625924
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-029.tar",
+          "bytes": 536657920,
+          "sha256": "8a2c16ceb2024128af13c791462842cf0cc9c9d8cd16ca8c6e282ecca7eb5111",
+          "cache_files": 2626,
+          "cache_bytes": 534654776
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-030.tar",
+          "bytes": 536770560,
+          "sha256": "4cacafdd52e4c6519c493adbe9975162711774151d4e73d88777e0ceeb0aebd7",
+          "cache_files": 2480,
+          "cache_bytes": 534868260
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-031.tar",
+          "bytes": 536565760,
+          "sha256": "0ceeb8c8141edc69072e456589f818f9361f62d17b7386730546bca1a92401dd",
+          "cache_files": 2598,
+          "cache_bytes": 534570804
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-032.tar",
+          "bytes": 536862720,
+          "sha256": "b2d7b99fde916b6beca219cf51a4c6420bdf4fcad95f639b3ad5ceaf75fb2961",
+          "cache_files": 2886,
+          "cache_bytes": 534642140
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-033.tar",
+          "bytes": 536821760,
+          "sha256": "70504dcd98f801598ec02ed4974448acfdbb0f2d1bc8de03e548e820ea83d075",
+          "cache_files": 2966,
+          "cache_bytes": 534549920
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-034.tar",
+          "bytes": 536688640,
+          "sha256": "94a15a284dfba6a8d688c92da8c63e4246ffa17f29d7e372a72261b490c0ea41",
+          "cache_files": 3223,
+          "cache_bytes": 534199012
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-035.tar",
+          "bytes": 536647680,
+          "sha256": "24c43c17b1e1e5e879d1b8e169cdec9f6e261d8e17939acdaf8f998780bb6204",
+          "cache_files": 2523,
+          "cache_bytes": 534726100
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-036.tar",
+          "bytes": 536739840,
+          "sha256": "84c6e7438ea6ed5de5bacdf5b03850887e8eb2b45770afcfc743396def611b50",
+          "cache_files": 2852,
+          "cache_bytes": 534553460
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-037.tar",
+          "bytes": 536657920,
+          "sha256": "9ddb8137a05279ebe660578dee6c57dc6b9a5fdef584330df829bf0fd6c91903",
+          "cache_files": 2526,
+          "cache_bytes": 534716000
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-038.tar",
+          "bytes": 536473600,
+          "sha256": "407f56457e6af29c816941207a6efbef70b1c071d7b3b7a1415683c3a3999197",
+          "cache_files": 2281,
+          "cache_bytes": 534725336
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-039.tar",
+          "bytes": 536719360,
+          "sha256": "f0fb46381cc11330a3a7da6216872df78fe150ac4d2f5adf7569e53c5d2c0585",
+          "cache_files": 2365,
+          "cache_bytes": 534902084
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-040.tar",
+          "bytes": 536842240,
+          "sha256": "0c814ad642cdda350d4a1eeb12d19d7b4295a256a5b15b40ae4d6ce6dca30be4",
+          "cache_files": 2213,
+          "cache_bytes": 535149756
+        },
+        {
+          "path": "data/pdm_metric_cache_navtrain-041.tar",
+          "bytes": 47994880,
+          "sha256": "96b968ecad35f633fde402753307d7bb779a2d85c82513657edf6253a04d7779",
+          "cache_files": 261,
+          "cache_bytes": 47789564
+        }
+      ],
+      "complete": true,
+      "file_manifest": "metadata/pdm_navtrain_files.jsonl.gz",
+      "file_manifest_sha256": "3d6641ae28a5f798699dd40bd38480ad2502f6e227aa306276c911a4db57f997",
+      "archive_bytes": 22052311040
+    },
+    {
+      "split": "navtest",
+      "source_root": "/mnt/zhaozc_workspace/official_DrivoR_clean/data_runtime/drivor_official_navtest_full_cache_20261007/metric_cache",
+      "scenes": 12146,
+      "files": 12146,
+      "raw_bytes": 3164186208,
+      "metadata": [
+        {
+          "name": "metric_cache_metadata_node_0.csv",
+          "source_sha256": "8e89538219152fc26ab3fa21a3e8170b8b367893b0665bf0ab25cbb3be7a3451"
+        }
+      ],
+      "shards": [
+        {
+          "path": "data/pdm_metric_cache_navtest-000.tar",
+          "bytes": 536453120,
+          "sha256": "27e663953da32d94403b98c9ef441a5bd5481164b2b6443f38535aacc02b0b06",
+          "cache_files": 1835,
+          "cache_bytes": 534051352
+        },
+        {
+          "path": "data/pdm_metric_cache_navtest-001.tar",
+          "bytes": 536791040,
+          "sha256": "108cb0db002217a5de92ffc55274f3e9a5644a437e8547c6fec45a182ee5443c",
+          "cache_files": 1929,
+          "cache_bytes": 535308248
+        },
+        {
+          "path": "data/pdm_metric_cache_navtest-002.tar",
+          "bytes": 536647680,
+          "sha256": "7cf26c0003d98f68987191f796c00b2445612fa31064b7c5f7fef7cc60ad112f",
+          "cache_files": 2027,
+          "cache_bytes": 535090652
+        },
+        {
+          "path": "data/pdm_metric_cache_navtest-003.tar",
+          "bytes": 536719360,
+          "sha256": "7b2ab1bb6b9f980a0dd543b0ab81785ca80bed1dfd5f7d7ab206818de54d8f21",
+          "cache_files": 2226,
+          "cache_bytes": 535019508
+        },
+        {
+          "path": "data/pdm_metric_cache_navtest-004.tar",
+          "bytes": 536811520,
+          "sha256": "d22bb1a1dbd36e0e33b8fbb8dd172ca8ab18c624053f095b75981bc48345f892",
+          "cache_files": 2028,
+          "cache_bytes": 535248148
+        },
+        {
+          "path": "data/pdm_metric_cache_navtest-005.tar",
+          "bytes": 491079680,
+          "sha256": "71729f359fb82ab576f2b6d52bef2a4a0d3008c2534928164c679e025299b672",
+          "cache_files": 2101,
+          "cache_bytes": 489468300
+        }
+      ],
+      "complete": true,
+      "file_manifest": "metadata/pdm_navtest_files.jsonl.gz",
+      "file_manifest_sha256": "6b3e34c32af475d7ff9c64b9299bcb9b4d3ec625c9702bff600142dad7bcd383",
+      "archive_bytes": 3174502400
+    }
+  ],
+  "stage3_token_coverage_verified": true,
+  "verification": {
+    "full_unpack": true,
+    "per_file_sha256": true,
+    "metadata_relocation": true,
+    "verified_cache_files": 115434
+  }
+}

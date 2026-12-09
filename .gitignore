@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 /data/stage3_instance_full/
+/data/pdm_metric_cache/

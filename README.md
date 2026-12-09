@@ -1,6 +1,6 @@
 # Dataset
 
-用于 `Drivor-Steervit-new-data-noregister` 的 Stage-3 实例文本、逐句 grounding 标签，以及当前完成全量 NAVTEST 评测后分数最高的 epoch21 权重。
+用于 `Drivor-Steervit-new-data-noregister` 的 Stage-3 实例文本、逐句 grounding 标签、训练与评测 PDM metric cache，以及当前完成全量 NAVTEST 评测后分数最高的 epoch21 权重。
 
 ## 内容
 
@@ -31,7 +31,7 @@ python scripts/unpack_dataset.py --navsim-root /path/to/navsim/dataset
 
 解包结果位于 `data/stage3_instance_full/`。脚本会检查压缩包 SHA-256、场景数和标签文件是否齐全，然后将标签与图像路径改为本机路径。为避免覆盖已有数据，脚本会拒绝向已存在的 `data/stage3_instance_full/` 解包。
 
-原始 NAVSIM 图像、日志、地图及 PDM metric cache 需要单独准备。原始数据来源：[OpenScene](https://huggingface.co/datasets/OpenDriveLab/OpenScene)，数据组织与下载说明见 [NAVSIM](https://github.com/autonomousvision/navsim)。需要的目录结构如下：
+原始 NAVSIM 图像、日志和地图需要单独准备。训练与评测的 PDM metric cache 已另行提供，见下一节。原始数据来源：[OpenScene](https://huggingface.co/datasets/OpenDriveLab/OpenScene)，数据组织与下载说明见 [NAVSIM](https://github.com/autonomousvision/navsim)。需要的目录结构如下：
 
 ```text
 NAVSIM_ROOT/
@@ -52,6 +52,36 @@ export OPENSCENE_DATA_ROOT="/path/to/navsim/dataset"
 export NUPLAN_MAPS_ROOT="$OPENSCENE_DATA_ROOT/maps"
 ```
 
+## PDM metric cache
+
+| 缓存 | 场景数 | 用途 |
+| --- | ---: | --- |
+| `navtrain` | 103,288 | 训练和验证，与 Stage-3 train + val 的 token 完全对应 |
+| `navtest` | 12,146 | 全量 NAVTEST PDMS 评测 |
+
+缓存文件保留原始 `metric_cache.pkl` 字节，文件本身已采用 LZMA 压缩。为方便下载和重试，缓存打包为每个不超过 512 MiB 的独立 TAR 分片，使用 Git LFS 存储，无需手动拼接。路径、大小、场景数、每片 SHA-256 见 `metadata/pdm_metric_cache_manifest.json`；逐个缓存文件的校验记录见 `metadata/pdm_navtrain_files.jsonl.gz` 和 `metadata/pdm_navtest_files.jsonl.gz`。
+
+```bash
+# 在仓库目录执行；可单独获取缓存分片。
+git lfs pull --include="data/pdm_metric_cache_*.tar"
+
+# 校验分片与每个缓存文件，并将 metadata CSV 的路径改成本机绝对路径。
+python scripts/unpack_pdm_cache.py
+
+# 也可以仅解包一个划分，或指定缓存存放位置。
+python scripts/unpack_pdm_cache.py --split navtest --destination /path/to/pdm_cache
+```
+
+默认解包到 `data/pdm_metric_cache/navtrain/` 和 `data/pdm_metric_cache/navtest/`。指定 `--destination` 时，这两个划分放在指定目录下。脚本拒绝覆盖已经存在的缓存目录。
+
+训练启动脚本使用：
+
+```bash
+export DRIVOR_TRAIN_METRIC_CACHE_PATH="/path/to/Dataset/data/pdm_metric_cache/navtrain"
+```
+
+`run_scratch_8gpu_dlc.sh` 会在尚不存在时创建 `$NAVSIM_EXP_ROOT/train_metric_cache` 软链接。已有工程需要确认该软链接指向解包后的训练缓存。评测时，将 `evaluate_drivor_steer.py` 的 `--metric-cache` 设置为 `/path/to/Dataset/data/pdm_metric_cache/navtest`。
+
 ## Checkpoint 和评测
 
 ```text
@@ -60,7 +90,7 @@ checkpoints/langinst_noreg_h8_16gpu_40ep/12.07_10.33/
 └── lightning_logs/version_0/checkpoints/epoch=21-step=8866.ckpt
 ```
 
-权重保留原始 Lightning checkpoint 格式与目录层次；保存的 Hydra 配置保留原训练参数。迁移机器时，需要按实际位置调整配置中的 DINOv2、RoBERTa、SteerViT 等本地模型路径，并准备原代码要求的模型依赖与 metric cache。
+权重保留原始 Lightning checkpoint 格式与目录层次；保存的 Hydra 配置保留原训练参数。迁移机器时，需要按实际位置调整配置中的 DINOv2、RoBERTa、SteerViT 等本地模型路径，并准备原代码要求的模型依赖。
 
 | 项目 | 值 |
 | --- | --- |

@@ -46,8 +46,8 @@
   },
   "excluded": [
     "Original NAVSIM sensor images, logs and maps",
-    "PDM metric caches",
     "Data generation intermediates and launcher logs",
     "Other training checkpoints"
-  ]
+  ],
+  "pdm_metric_cache_manifest": "metadata/pdm_metric_cache_manifest.json"
 }
